@@ -14,7 +14,7 @@ data:
   CHAT_MODEL: "qwen3:8b"
   OLLAMA_TIMEOUT: "180"
 ---
-apiVersion: v1
+apiVersion: v1 
 kind: Secret
 metadata:
   name: langfuse-credentials

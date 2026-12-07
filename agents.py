@@ -1,4 +1,4 @@
-import json
+import json 
 from typing import TypedDict
 from langgraph.graph import StateGraph, START, END
 from db import fetch_series, make_chart
@@ -37,7 +37,7 @@ def product_agent(state: AnalysisState):
             'trace': state['trace'] + ['product_agent']}
 
 @observe(name="after_product", capture_input=False)
-def after_product(state):
+def after_product(state): 
     return 'customer_agent' if 'customer' in state['selected'] else 'summarize'
 
 
